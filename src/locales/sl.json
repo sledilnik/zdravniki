@@ -63,7 +63,8 @@
             "notFound": "404: stran ne obstaja",
             "home": "Zdravniki - Sledilnik",
             "about": "O strani",
-            "faq": "Pogosta vprašanja"
+            "faq": "Pogosta vprašanja",
+            "analytics": "Analitika"
         }
     },
     "reportError": {
