@@ -2,7 +2,7 @@
 # to master by .github/workflows/build.yml). pullPolicy Always so a rollout
 # picks up a freshly pushed `latest`.
 image:
-  tag: master-87692c0-1797668592
+  tag: master-d33cae3-1797672816
   pullPolicy: Always
   repository: ghcr.io/sledilnik/doctors-website
 host: stage-zdravniki.sledilnik.org
