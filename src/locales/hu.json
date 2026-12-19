@@ -64,7 +64,8 @@
     },
     "footer": {
         "dataSource": "Adatforrás",
-        "lastChange": "Utolsó módosítás"
+        "lastChange": "Utolsó módosítás",
+        "links": "Linkek"
     },
     "accepts": "fogad",
     "rejects": "nem fogad",
